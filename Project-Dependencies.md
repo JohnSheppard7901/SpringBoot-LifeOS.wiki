@@ -1,5 +1,14 @@
 This page documents the dependencies currently used in the project and explains their purpose within the backend architecture.
 
+## Dependencies Overview
+
+- Spring Web
+- Spring Data JPA
+- PostgreSQL Driver
+- Validation
+- Lombok
+
+---
 
 # 1. Spring Web
 
