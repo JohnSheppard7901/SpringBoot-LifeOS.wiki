@@ -42,6 +42,18 @@ private String description;
 ```
 
 
+- **Automatic timestamps (creation & update times)**:  
+  You can automatically track when an entity is created or updated using `@CreationTimestamp` and `@UpdateTimestamp` (Hibernate-specific annotations). These fields are automatically populated by Hibernate: `createdAt` is set when the entity is first persisted, and `updatedAt` is updated whenever the entity is modified.
+
+```java
+@CreationTimestamp
+private LocalDateTime createdAt;
+
+@UpdateTimestamp
+private LocalDateTime updatedAt;
+```
+
+
 - `@Temporal`: Specifies the type of `Date` field.
   - `TemporalType.DATE` → stores only the date (yyyy-MM-dd).
   - `TemporalType.TIME` → stores only the time.
