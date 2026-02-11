@@ -1,1 +1,1 @@
-Welcome to the SpringBoot-LifeOS wiki!
+This project is a backend application built with Spring Boot. The purpose is to learn Spring Boot while developing a functional application.
