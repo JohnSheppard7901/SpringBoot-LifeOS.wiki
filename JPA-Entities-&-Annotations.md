@@ -91,7 +91,7 @@ private String longText;
 private String temporaryValue;
 ```
 
-## 3. Validation Annotations
+## 4. Validation Annotations
 
 You can add Bean Validation annotations to entity fields to enforce constraints:
 - `@NotNull` → the field cannot be null.
