@@ -3,7 +3,7 @@ This project is a backend application built with Spring Boot. The purpose is to 
 
 
 Vorgehensreihenfolge:
-1. [Entity erstellen](JPA-Entities-&-Annotations)
+1. [Entity erstellen](1.-JPA-Entities-&-Annotations)
 2. Repository erstellen
 3. Service Layer erstellen
 4. REST Controller erstellen
