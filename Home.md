@@ -2,12 +2,14 @@ This project is a backend application built with Spring Boot. The purpose is to 
 
 
 
-Vorgehensreihenfolge:
-1. [Create an entity](1.-JPA-Entities-&-Annotations)
-2. [Create a database connection](2.-Connecting-Spring-Boot-to-PostgreSQL-using-Docker)
-3. [Create a repository]()
+Implementation Workflow:
+1. [Entity](1.-JPA-Entities-&-Annotations) – Define your JPA entities and annotations to model the database tables. 
+2. [Database connection](2.-Connecting-Spring-Boot-to-PostgreSQL-using-Docker) – Set up and verify the connection to PostgreSQL, e.g., using Docker.
+3. [Repository](3.-Repository-Interface) – Create repository interfaces to handle data access and queries.  
+4. [DTOs and Mapping](4.-DTOs-and-Mapping) – Design Data Transfer Objects and mapping logic to separate internal models from API responses.  
+3. [Service Layer]() – Implement business logic and coordinate between repositories and controllers. 
+4. [REST Controller]() – Expose endpoints to handle HTTP requests and communicate with the service layer.  
+5. [API Testing]() – Use tools like ApiDog to manually test endpoints and ensure expected behavior.
+6. [Unit Tests]() – Write automated tests for services, repositories, and controllers to validate functionality.
+ 
 
-3. Service Layer erstellen
-4. REST Controller erstellen
-5. Test mit Tool wie ApiDog
-6. Refactor Controllers mit DTOs
