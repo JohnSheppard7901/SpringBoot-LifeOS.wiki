@@ -12,6 +12,10 @@ The application follows a clean architecture approach with entities, repositorie
 0. [MVC Architecture](MVC-Architecture)  
     Explain the overall layered architecture and how the components (Entity → Repository → Service → Controller) interact.
 
+0. [Dependency Injection & IoC](0.3-Dependency-Injection-&-IoC)  
+   Understand the Inversion of Control principle and how Spring manages beans and dependencies using annotations such as `@Component`, `@Service`, and constructor injection.
+
+
 1. [JPA Entities & Annotations](1.-JPA-Entities-&-Annotations)  
    Define your JPA entities and configure relationships using annotations to model the database structure.
 
