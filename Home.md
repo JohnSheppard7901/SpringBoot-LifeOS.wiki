@@ -6,6 +6,11 @@ The application follows a clean architecture approach with entities, repositorie
 
 
 ## Implementation Workflow
+0. [Spring Boot Dependencies](Spring-Boot-Dependencies)  
+   Define and manage required dependencies in `pom.xml`, including Spring Web, Spring Data JPA, PostgreSQL Driver, Testing libraries, and additional tools.
+
+0. [MVC Architecture](MVC-Architecture)  
+    Explain the overall layered architecture and how the components (Entity → Repository → Service → Controller) interact.
 
 1. [JPA Entities & Annotations](1.-JPA-Entities-&-Annotations)  
    Define your JPA entities and configure relationships using annotations to model the database structure.
@@ -40,5 +45,4 @@ The application follows a clean architecture approach with entities, repositorie
 11. [File Upload with MinIO](9.-File-Upload-with-MinIO)  
     Implement file upload functionality using MinIO as object storage, including storage abstraction and download support.
 
-12. [MVC Architecture](MVC-Architecture)  
-    Explain the overall layered architecture and how the components (Entity → Repository → Service → Controller) interact.
+
